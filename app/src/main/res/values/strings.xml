@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Bichinho</string>
+    <string name="txt_humor">Humor: %1$s</string>
+    <string name="btn_alimentar">Dar Comida</string>
+    <string name="btn_brincar">Brincar</string>
+    <string name="desc_pet">Imagem do Bichinho</string>
+    <string name="humor_fome">Com Fome</string>
+    <string name="humor_feliz">Feliz</string>
+    <string name="humor_neutro">Neutro</string>
+</resources>
